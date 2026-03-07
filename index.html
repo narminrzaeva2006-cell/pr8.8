@@ -1,274 +1,61 @@
-<!DOCTYPE html>
-<html lang="ru">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VecheRia | Интернет-магазин вечерних платьев</title>
+<!-- ========== НОВЫЙ БЛОК: ФОРМА ОБРАТНОЙ СВЯЗИ ========== -->
+<section class="feedback-section" style="padding: 40px 20px; max-width: 600px; margin: 0 auto;">
+    <h2 style="text-align: center; margin-bottom: 30px;">Остались вопросы? Напишите нам!</h2>
     
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    
-    <!-- Bootstrap Icons -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
-    
-    <style>
-        .card-img-top {
-            background-color: #f0f0f0;
-            height: 250px;
-            object-fit: cover;
-        }
-        .hero-img-placeholder {
-            background: linear-gradient(145deg, #f0f0f0 0%, #e0e0e0 100%);
-            border: 2px dashed #aaa;
-            border-radius: 8px;
-            height: 400px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            color: #666;
-            font-size: 1.2rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-        }
-    </style>
-</head>
-<body>
-
-    <!-- Навигация -->
-    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
-        <div class="container">
-            <a class="navbar-brand fw-bold" href="javascript:void(0)">
-                <i class="bi bi-gem me-2 text-primary"></i>VecheRia
-            </a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav ms-auto">
-                    <li class="nav-item">
-                        <a class="nav-link active" href="javascript:void(0)">Главная</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="javascript:void(0)">Каталог</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="javascript:void(0)">Контакты</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link position-relative" href="javascript:void(0)">
-                            <i class="bi bi-bag fs-5"></i>
-                            <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-dark">0</span>
-                        </a>
-                    </li>
-                </ul>
+    <form id="feedbackForm">
+        <!-- Поле ФИО -->
+        <div class="field">
+            <label class="label" style="display: block; margin-bottom: 5px; font-weight: bold;">ФИО <span style="color: red;">*</span></label>
+            <div class="control">
+                <input class="input" type="text" id="fullname" placeholder="Иванов Иван Иванович" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
             </div>
+            <p class="help" id="fullnameHelp" style="font-size: 0.9em; color: #666;">Введите фамилию, имя и отчество</p>
         </div>
-    </nav>
 
-    <!-- Hero секция -->
-    <section class="bg-dark text-light py-5 mt-5">
-        <div class="container py-5">
-            <div class="row align-items-center g-5">
-                <div class="col-lg-6">
-                    <h1 class="display-3 fw-bold mb-4">Найди платье для особого момента</h1>
-                    <p class="lead mb-4">Турецкие вечерние платья премиум-качества. Доставка по всей России.</p>
-                    <div class="d-flex gap-3">
-                        <a href="javascript:void(0)" class="btn btn-primary btn-lg px-4">
-                            <i class="bi bi-eye me-2"></i>Смотреть коллекцию
-                        </a>
-                        <a href="javascript:void(0)" class="btn btn-outline-light btn-lg px-4">
-                            <i class="bi bi-info-circle me-2"></i>Контакты
-                        </a>
-                    </div>
-                </div>
-                <div class="col-lg-6">
-    <div class="rounded-3 shadow" style="height: 400px; overflow: hidden;">
-        <img src="assets/img/i (76).webp" 
-             alt="Вечернее платье" 
-             class="w-100 h-100"
-             style="object-fit: cover; object-position: center;"
-             onerror="this.onerror=null; this.src='https://via.placeholder.com/600x400?text=ФОТО+ПЛАТЬЯ'; this.style.objectFit='cover';">
-    </div>
-</div>
-
-    <!-- Преимущества -->
-    <section class="py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">Почему выбирают нас</h2>
-            <div class="row g-4">
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 text-center shadow-sm">
-                        <div class="card-body">
-                            <i class="bi bi-truck display-4 text-primary mb-3"></i>
-                            <h3>Быстрая доставка</h3>
-                            <p class="text-muted">Доставка по всей России от 2 дней</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 text-center shadow-sm">
-                        <div class="card-body">
-                            <i class="bi bi-rulers display-4 text-primary mb-3"></i>
-                            <h3>Таблицы размеров</h3>
-                            <p class="text-muted">Подробные таблицы турецких размеров</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 text-center shadow-sm">
-                        <div class="card-body">
-                            <i class="bi bi-arrow-return-left display-4 text-primary mb-3"></i>
-                            <h3>Простой возврат</h3>
-                            <p class="text-muted">14 дней на возврат без вопросов</p>
-                        </div>
-                    </div>
-                </div>
+        <!-- Поле Телефон -->
+        <div class="field">
+            <label class="label" style="display: block; margin-bottom: 5px; font-weight: bold;">Телефон <span style="color: red;">*</span></label>
+            <div class="control">
+                <input class="input" type="tel" id="phone" placeholder="+7 (___) ___-__-__" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
             </div>
+            <p class="help" id="phoneHelp" style="font-size: 0.9em; color: #666;">Формат: +7 (999) 123-45-67</p>
         </div>
-    </section>
 
-    <!-- Популярные модели -->
-    <section class="py-5 bg-light">
-        <div class="container">
-            <h2 class="text-center mb-5">Популярные модели</h2>
-            <div class="row g-4">
-                <!-- Карточка 1 -->
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <img src="assets/img/6be27014a5179714a83223f7076fe2cc.jpg" 
-     class="card-img-top" 
-     alt="Платье Империя" 
-     style="height: 250px; object-fit: cover; width: 100%;">
-                        <div class="card-body">
-                            <h5 class="card-title">Вечернее платье "Клеопатра"</h5>
-                            <p class="card-text text-muted">Длина в пол, цветочная, открытая спина</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="h5 mb-0">12 990 ₽</span>
-                                <a href="javascript:void(0)" class="btn btn-outline-primary btn-sm">Подробнее</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Карточка 2 -->
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm">
-                       <img src="assets/img/IMG_9666.JPG" 
-     class="card-img-top" 
-     alt="Платье Империя" 
-     style="height: 250px; object-fit: cover; width: 100%;">
-                        <div class="card-body">
-                            <h5 class="card-title">Коктейльное платье "Милан"</h5>
-                            <p class="card-text text-muted">Длина миди, пайетки, стразы</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="h5 mb-0">9 490 ₽</span>
-                                <a href="javascript:void(0)" class="btn btn-outline-primary btn-sm">Подробнее</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Карточка 3 -->
-                <div class="col-md-4">
-                    <div class="card h-100 border-0 shadow-sm">
-                        <img src="assets/img/IMG_9674.JPG" 
-     class="card-img-top" 
-     alt="Платье Империя" 
-     style="height: 250px; object-fit: cover; width: 100%;">
-                        <div class="card-body">
-                            <h5 class="card-title">Платье "Империя"</h5>
-                            <p class="card-text text-muted">Высокая талия, шифон, цвет бордовый</p>
-                            <div class="d-flex justify-content-between align-items-center">
-                                <span class="h5 mb-0">14 990 ₽</span>
-                                <a href="javascript:void(0)" class="btn btn-outline-primary btn-sm">Подробнее</a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- Поле Email -->
+        <div class="field">
+            <label class="label" style="display: block; margin-bottom: 5px; font-weight: bold;">Email <span style="color: red;">*</span></label>
+            <div class="control">
+                <input class="input" type="email" id="email" placeholder="example@mail.ru" style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px;">
             </div>
+            <p class="help" id="emailHelp" style="font-size: 0.9em; color: #666;">Введите корректный email адрес</p>
         </div>
-    </section>
 
-    <!-- Блок FAQ -->
-    <section class="py-5">
-        <div class="container">
-            <h2 class="text-center mb-5">Часто задаваемые вопросы</h2>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="accordion" id="faqAccordion">
-                        <div class="accordion-item">
-                            <h3 class="accordion-header">
-                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
-                                    Как подобрать размер?
-                                </button>
-                            </h3>
-                            <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    У каждого товара есть подробная таблица турецких размеров. Вы можете измерить свои параметры и сравнить с таблицей.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
-                                    Сколько дней доставка?
-                                </button>
-                            </h3>
-                            <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Доставка по Москве — 1-2 дня, по России — от 3 до 7 дней в зависимости от региона.
-                                </div>
-                            </div>
-                        </div>
-                        <div class="accordion-item">
-                            <h3 class="accordion-header">
-                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
-                                    Можно ли вернуть платье?
-                                </button>
-                            </h3>
-                            <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
-                                <div class="accordion-body">
-                                    Да, у нас простая система возврата в течение 14 дней. Платье должно быть с бирками.
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+        <!-- Поле Сообщение -->
+        <div class="field">
+            <label class="label" style="display: block; margin-bottom: 5px; font-weight: bold;">Сообщение</label>
+            <div class="control">
+                <textarea class="textarea" id="message" placeholder="Текст сообщения..." style="width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; min-height: 100px;"></textarea>
             </div>
+            <p class="help" id="messageHelp" style="font-size: 0.9em; color: #666;">До 500 символов</p>
         </div>
-    </section>
 
-    <!-- Футер -->
-    <footer class="bg-dark text-light py-5">
-        <div class="container">
-            <div class="row gy-4">
-                <div class="col-md-4">
-                    <h5 class="mb-3">VecheRia</h5>
-                    <p class="text-secondary">Интернет-магазин вечерних платьев. Турецкое качество с доставкой по России.</p>
-                </div>
-                <div class="col-md-4">
-                    <h5 class="mb-3">Контакты</h5>
-                    <ul class="list-unstyled text-secondary">
-                        <li class="mb-2"><i class="bi bi-telephone me-2"></i>8 (800) xxx-xx-xx</li>
-                        <li class="mb-2"><i class="bi bi-envelope me-2"></i>xxx@xxx.ru</li>
-                        <li class="mb-2"><i class="bi bi-geo-alt me-2"></i>Москва, ул. xxx, x</li>
-                    </ul>
-                </div>
-                <div class="col-md-4">
-                    <h5 class="mb-3">Мы в соцсетях</h5>
-                    <div class="d-flex gap-3">
-                        <a href="javascript:void(0)" class="text-secondary fs-4"><i class="bi bi-instagram"></i></a>
-                        <a href="javascript:void(0)" class="text-secondary fs-4"><i class="bi bi-telegram"></i></a>
-                        <a href="javascript:void(0)" class="text-secondary fs-4"><i class="bi bi-vk"></i></a>
-                    </div>
-                </div>
-            </div>
-            <hr class="my-4 bg-secondary">
-            <div class="text-center text-secondary small">
-                <p class="mb-0">&copy; 2025 VecheRia. Все права защищены.</p>
-            </div>
+        <!-- Согласие на обработку данных -->
+        <div class="field" style="margin: 20px 0;">
+            <label class="checkbox" style="display: flex; align-items: center; gap: 10px;">
+                <input type="checkbox" id="agreement" required>
+                <span>Я согласен на обработку персональных данных</span>
+            </label>
         </div>
-    </footer>
 
-    <!-- Bootstrap JS -->
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+        <!-- Кнопка отправки -->
+        <div style="display: flex; gap: 10px; justify-content: center;">
+            <button type="submit" style="background: #007bff; color: white; padding: 12px 30px; border: none; border-radius: 4px; cursor: pointer;">Отправить</button>
+            <button type="reset" style="background: #6c757d; color: white; padding: 12px 30px; border: none; border-radius: 4px; cursor: pointer;">Очистить</button>
+        </div>
+    </form>
+</section>
+    <!-- Подключаем скрипты для формы -->
+    <script src="scripts/validation.js"></script>
+    <script src="scripts/consoleLogger.js"></script>
 </body>
-</html>
+<!-- ========== КОНЕЦ БЛОКА С ФОРМОЙ ========== -->
